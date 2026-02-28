@@ -1,0 +1,51 @@
+.fashion {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: linear-gradient(to left,rgb(236, 193, 100),rgb(235, 35, 235),orange);
+  font-family: Arial, sans-serif;
+}
+.fashion-title {
+  text-align: center;
+  font-size: 40px;
+  color: #111827;
+}
+.fashion-subtitle {
+  text-align: center;
+  color: #6b7280;
+  margin-bottom: 40px;
+}
+.fashion-grid {
+  display: grid;
+  
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+.fashion-card {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  cursor: pointer;
+  height: 300px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+  transition: transform 0.3s;
+}
+.fashion-card:hover {
+  transform: translateY(-8px);
+}
+.fashion-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.fashion-card span {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0,0,0,0.6);
+  color: white;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-size: 20px;
+  font-weight: bold;
+}

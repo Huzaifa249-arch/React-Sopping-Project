@@ -1,0 +1,47 @@
+/* Contact.css */
+
+.cont {
+    width: 500px;
+    margin: 80px auto;
+    padding: 25px;
+    background: hsl(316, 31%, 90%);
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+.cont input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.cont input:hover {
+    border-color: #3b82f6;
+}
+
+.conta {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #3b82f6;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.conta:hover {
+    background: #2563eb;
+    transform: translateY(-2px);
+}
+.text {
+    width: 450px;
+    height:100px;
+    padding:10px 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border-radius: 20px;
+}

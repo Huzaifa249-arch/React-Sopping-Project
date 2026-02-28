@@ -1,0 +1,21 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  background-color: #e878ca;
+  border-radius: 30px;
+  color: white;
+}
+.nav img{
+  width: 70px;
+  height: 70px;
+  border-radius: 20px;
+}
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+.navbar ul li:hover{
+  text-decoration: underline;
+}

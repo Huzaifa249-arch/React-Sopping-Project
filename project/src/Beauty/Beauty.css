@@ -1,0 +1,81 @@
+.beauty {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: #fff1f2;
+  font-family: Arial, sans-serif;
+}
+
+.beauty-title {
+  text-align: center;
+  font-size: 40px;
+  color: #881337;
+}
+
+.beauty-subtitle {
+  text-align: center;
+  color: #9f1239;
+  margin-bottom: 40px;
+}
+
+/* GRID */
+.beauty-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+/* CARD */
+.beauty-card {
+  background: white;
+  border-radius: 18px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 10px 22px rgba(0,0,0,0.15);
+  transition: transform 0.3s;
+}
+
+.beauty-card:hover {
+  transform: translateY(-8px);
+}
+
+.beauty-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.beauty-card h3 {
+  margin: 15px 0 5px;
+}
+
+.price {
+  color: #be123c;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* BUTTONS */
+.btn-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.btn-group button {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.cart {
+  background: #fda4af;
+}
+
+.buy {
+  background: #be123c;
+  color: white;
+}
